@@ -1,0 +1,486 @@
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ git --version
+git version 2.54.0.windows.1
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ pwd
+/c/Users/Sai Manohar
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ ls
+ ARIMA_Bitcoin_Prediction_Ritvik.ipynb
+ AppData/
+'Application Data'@
+'Association Rule Mining.ipynb'
+ B2B_AI_Models_Analysis_py.ipynb
+ BTC_validation.png
+ CASE_1.ipynb
+ CASE_2.ipynb
+'Chapter 8.ipynb'
+'Chapter_4_Multiple_Linear_Regression .ipynb'
+'Churn Prediction.ipynb'
+ Contacts/
+ Cookies@
+ Credit_Risk.ipynb
+'DMPA final project.ipynb'
+ DMPAGroupProject.ipynb
+ Desktop/
+ Discrete.ipynb
+ Documents/
+ Downloads/
+ EXERCISES.ipynb
+ Exam.twb
+ Exercise_Session28.ipynb
+ Favorites/
+ GermanCreditdata.ipynb
+ Group10.ipynb
+ IPLAuction.ipynb
+ IPL_Regression.ipynb
+ Implementing_Recursion_in_Python.ipynb
+ Jedi/
+ KDE_plots.ipynb
+ Links/
+'Local Settings'@
+ Log_ROC.png
+'MBA-BA ARIMA model.ipynb'
+'MBA-BA Hierarchical Clustering.ipynb'
+'MBA-BA K-means Stock data.ipynb'
+ MLPA_Chapter4.ipynb
+'MLPA_Chapter_4_Multiple_Linear_Regression (1).ipynb'
+'MLPA_Chapter_4_Simple_Linear_Regression (2).ipynb'
+'MLPA_Chapter_4_Simple_Linear_Regression (3).ipynb'
+'MLPA_Chapter_5_Classification_problems (1).ipynb'
+ Manohar/
+'Market Basket Association Rules.csv'
+'Maths Group 10 Assignment.ipynb'
+ Maths_Homework.ipynb
+ Microsoft/
+ Min_Max_Range_Updated.ipynb
+ Music/
+'My Documents'@
+ NTUSER.DAT
+ NTUSER.DAT{a87178b1-9196-11f0-8bed-e01b0a813938}.TM.blf
+ NTUSER.DAT{a87178b1-9196-11f0-8bed-e01b0a813938}.TMContainer00000000000000000001.regtrans-ms
+ NTUSER.DAT{a87178b1-9196-11f0-8bed-e01b0a813938}.TMContainer00000000000000000002.regtrans-ms
+'NYC_Taxi_Trip_Duration_EDA and ML model_ Manohar.ipynb'
+ NetHood@
+ OneDrive/
+ Pictures/
+ PrintHood@
+'Python class 4.ipynb'
+ Recent@
+'Saved Games'/
+ Searches/
+ Selenium.ipynb
+ SendTo@
+'Start Menu'@
+'String Manipulation And File handling- Manohar.ipynb'
+ Templates@
+ Univariate_Analysis_Numerical_Variables.ipynb
+ Untitled.ipynb
+ Untitled1.ipynb
+ Untitled10.ipynb
+ Untitled11.ipynb
+ Untitled12.ipynb
+ Untitled13.ipynb
+ Untitled2.ipynb
+ Untitled3.ipynb
+ Untitled4.ipynb
+ Untitled5.ipynb
+ Untitled6.ipynb
+ Untitled7.ipynb
+ Untitled8.ipynb
+ Untitled9.ipynb
+ Variable_Identification.ipynb
+'VenkataSaiManohar Thamma.ipynb'
+ Videos/
+ _Data_Structure_-_List_List_Project_and_Tuple.ipynb
+ _Sorting_the_DataFrame.ipynb
+ ansel/
+ autoArima28-03.ipynb
+ chd_tree.odt
+ chd_tree.png
+ churn_prediction.csv
+ data_science.txt
+ dataset.csv
+ edb_languagepack_4.exe*
+ edb_npgsql.exe*
+ edb_pgagent_pg16.exe*
+ edb_pgbouncer.exe*
+ edb_pgjdbc.exe*
+ edb_psqlodbc.exe*
+ edb_psqlodbc.exe-20240708120607*
+ exampractice.ipynb
+ generative_art.png
+ generative_art.ps
+ gobardhan_all_states_data.csv
+ gobardhan_plant_data.csv
+ gobardhan_plant_data_final.csv
+ gobardhan_plants_all_pages.csv
+ gobardhan_plants_by_state.csv
+ gobardhan_plants_by_state_complete.csv
+ gobardhan_plants_by_state_final.csv
+ gobardhan_plants_by_state_full.csv
+ gss2.xlsx
+ gss2_modified.xlsx
+ gss5.xlsx
+ knime-workspace/
+ knn.ipynb
+ micromamba/
+'model_fitting (1).py'
+ model_fitting.py
+ nifty50_1yr_sheets.xlsx
+ ntuser.dat.LOG1
+ ntuser.dat.LOG2
+ ntuser.ini
+ numbers.txt
+ numbers_1.txt
+ nyc_taxi_trip_duration.csv
+ postgresql_12.exe*
+ postgresql_13.exe*
+ postgresql_14.exe*
+ postgresql_15.exe*
+ postgresql_16.exe*
+ sales.txt
+ socnetv-data/
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ cd D:\Git demo
+bash: cd: too many arguments
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ cd D:\
+> pwd
+bash: cd: D:pwd: No such file or directory
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ ls
+ ARIMA_Bitcoin_Prediction_Ritvik.ipynb
+ AppData/
+'Application Data'@
+'Association Rule Mining.ipynb'
+ B2B_AI_Models_Analysis_py.ipynb
+ BTC_validation.png
+ CASE_1.ipynb
+ CASE_2.ipynb
+'Chapter 8.ipynb'
+'Chapter_4_Multiple_Linear_Regression .ipynb'
+'Churn Prediction.ipynb'
+ Contacts/
+ Cookies@
+ Credit_Risk.ipynb
+'DMPA final project.ipynb'
+ DMPAGroupProject.ipynb
+ Desktop/
+ Discrete.ipynb
+ Documents/
+ Downloads/
+ EXERCISES.ipynb
+ Exam.twb
+ Exercise_Session28.ipynb
+ Favorites/
+ GermanCreditdata.ipynb
+ Group10.ipynb
+ IPLAuction.ipynb
+ IPL_Regression.ipynb
+ Implementing_Recursion_in_Python.ipynb
+ Jedi/
+ KDE_plots.ipynb
+ Links/
+'Local Settings'@
+ Log_ROC.png
+'MBA-BA ARIMA model.ipynb'
+'MBA-BA Hierarchical Clustering.ipynb'
+'MBA-BA K-means Stock data.ipynb'
+ MLPA_Chapter4.ipynb
+'MLPA_Chapter_4_Multiple_Linear_Regression (1).ipynb'
+'MLPA_Chapter_4_Simple_Linear_Regression (2).ipynb'
+'MLPA_Chapter_4_Simple_Linear_Regression (3).ipynb'
+'MLPA_Chapter_5_Classification_problems (1).ipynb'
+ Manohar/
+'Market Basket Association Rules.csv'
+'Maths Group 10 Assignment.ipynb'
+ Maths_Homework.ipynb
+ Microsoft/
+ Min_Max_Range_Updated.ipynb
+ Music/
+'My Documents'@
+ NTUSER.DAT
+ NTUSER.DAT{a87178b1-9196-11f0-8bed-e01b0a813938}.TM.blf
+ NTUSER.DAT{a87178b1-9196-11f0-8bed-e01b0a813938}.TMContainer00000000000000000001.regtrans-ms
+ NTUSER.DAT{a87178b1-9196-11f0-8bed-e01b0a813938}.TMContainer00000000000000000002.regtrans-ms
+'NYC_Taxi_Trip_Duration_EDA and ML model_ Manohar.ipynb'
+ NetHood@
+ OneDrive/
+ Pictures/
+ PrintHood@
+'Python class 4.ipynb'
+ Recent@
+'Saved Games'/
+ Searches/
+ Selenium.ipynb
+ SendTo@
+'Start Menu'@
+'String Manipulation And File handling- Manohar.ipynb'
+ Templates@
+ Univariate_Analysis_Numerical_Variables.ipynb
+ Untitled.ipynb
+ Untitled1.ipynb
+ Untitled10.ipynb
+ Untitled11.ipynb
+ Untitled12.ipynb
+ Untitled13.ipynb
+ Untitled2.ipynb
+ Untitled3.ipynb
+ Untitled4.ipynb
+ Untitled5.ipynb
+ Untitled6.ipynb
+ Untitled7.ipynb
+ Untitled8.ipynb
+ Untitled9.ipynb
+ Variable_Identification.ipynb
+'VenkataSaiManohar Thamma.ipynb'
+ Videos/
+ _Data_Structure_-_List_List_Project_and_Tuple.ipynb
+ _Sorting_the_DataFrame.ipynb
+ ansel/
+ autoArima28-03.ipynb
+ chd_tree.odt
+ chd_tree.png
+ churn_prediction.csv
+ data_science.txt
+ dataset.csv
+ edb_languagepack_4.exe*
+ edb_npgsql.exe*
+ edb_pgagent_pg16.exe*
+ edb_pgbouncer.exe*
+ edb_pgjdbc.exe*
+ edb_psqlodbc.exe*
+ edb_psqlodbc.exe-20240708120607*
+ exampractice.ipynb
+ generative_art.png
+ generative_art.ps
+ gobardhan_all_states_data.csv
+ gobardhan_plant_data.csv
+ gobardhan_plant_data_final.csv
+ gobardhan_plants_all_pages.csv
+ gobardhan_plants_by_state.csv
+ gobardhan_plants_by_state_complete.csv
+ gobardhan_plants_by_state_final.csv
+ gobardhan_plants_by_state_full.csv
+ gss2.xlsx
+ gss2_modified.xlsx
+ gss5.xlsx
+ knime-workspace/
+ knn.ipynb
+ micromamba/
+'model_fitting (1).py'
+ model_fitting.py
+ nifty50_1yr_sheets.xlsx
+ ntuser.dat.LOG1
+ ntuser.dat.LOG2
+ ntuser.ini
+ numbers.txt
+ numbers_1.txt
+ nyc_taxi_trip_duration.csv
+ postgresql_12.exe*
+ postgresql_13.exe*
+ postgresql_14.exe*
+ postgresql_15.exe*
+ postgresql_16.exe*
+ sales.txt
+ socnetv-data/
+
+Sai Manohar@LeaderOfLegion MINGW64 ~
+$ cd /d
+
+Sai Manohar@LeaderOfLegion MINGW64 /d
+$ pwd
+/d
+
+Sai Manohar@LeaderOfLegion MINGW64 /d
+$ ls
+'$RECYCLE.BIN'/
+'1st year'/
+'2nd Year'/
+ AI/
+'AI work'/
+ AIWORK/
+ Accenture/
+ Accessibility/
+ Codex/
+ DTD/
+ Daggaz.xlsx
+ Data/
+'Data Story Telling - Activity (1).docx'
+ Demos/
+'Git demo'/
+'Group 9_Case 3.pdf'
+ Image20260429134920.png
+'Impostor Syndrome Check-in Activity.docx'
+'Jainalco Industries - Offer.pdf'
+'Kimpex flow'/
+ Looks/
+ Media/
+ OR/
+'PY files'/
+ Port/
+'Process Sketch.jpg'
+'Program Files'/
+'System Volume Information'/
+'Term IV Registration Form.docx'
+'Term-IV Fee Receipt.pdf'
+'Untitled19.ipynb - Colab.pdf'
+'WhatsApp Image 2025-08-31 at 20.13.55_6ce2a079.jpg'
+'WhatsApp Image 2025-08-31 at 20.13.55_9908484b.jpg'
+'WhatsApp Image 2025-09-16 at 00.25.01_c7a3b3c4.jpg'
+'WhatsApp Image 2025-09-16 at 00.44.31_26ca7142.jpg'
+'WhatsApp Image 2025-09-16 at 21.42.19_0d884963.jpg'
+ as/
+ bin/
+ claude/
+ config/
+ docsimp/
+ eclipse/
+ ext/
+'generated-image (2).png'
+ helpids.csv
+ ipo/
+ iso-swid/
+ jre/
+ lang/
+ lib/
+ libServer/
+ license/
+ miner/
+ scripts/
+ training/
+ version64.txt
+
+Sai Manohar@LeaderOfLegion MINGW64 /d
+$ cd Git demo
+bash: cd: too many arguments
+
+Sai Manohar@LeaderOfLegion MINGW64 /d
+$ cd Git\ demo
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo
+$ ls
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo
+$ pwd
+/d/Git demo
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo
+$ git init
+Initialized empty Git repository in D:/Git demo/.git/
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git add 1.txt
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   1.txt
+
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git config user.name "ManoharThamma"
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git config user.email "thammamanohar8@gmail.com"
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git commit -m "docs: Initial project files are loaded."
+[master (root-commit) e14f1bf] docs: Initial project files are loaded.
+ 1 file changed, 1 insertion(+)
+ create mode 100644 1.txt
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git log
+commit e14f1bfcbf7582698e8233c95606ed64ea15aeb4 (HEAD -> master)
+Author: ManoharThamma <thammamanohar8@gmail.com>
+Date:   Fri May 8 15:08:55 2026 +0530
+
+    docs: Initial project files are loaded.
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git add .
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   1.txt
+
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git commit -m "txt : added additional text"
+[master fe66331] txt : added additional text
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git remote add origin https://github.com/ThammaManohar/Git_demo.git
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git remote
+origin
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (master)
+$ git branch -M main
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (main)
+$ ^[[200~git push -u origin main
+bash: $'\E[200~git': command not found
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (main)
+$ git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (6/6), 481 bytes | 481.00 KiB/s, done.
+Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/ThammaManohar/Git_demo.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+Sai Manohar@LeaderOfLegion MINGW64 /d/Git demo (main)
+$
