@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Crypto Trend Chart</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Crypto Trend Chart</h1>
+      <p class="subtitle">24h price chart with a live Bullish / Bearish / Neutral read, powered by CoinGecko.</p>
+    </header>
+
+    <section class="controls">
+      <label class="field">
+        <span>Coin</span>
+        <select id="coinSelect">
+          <option value="bitcoin">Bitcoin (BTC)</option>
+          <option value="ethereum">Ethereum (ETH)</option>
+          <option value="solana">Solana (SOL)</option>
+          <option value="cardano">Cardano (ADA)</option>
+          <option value="dogecoin">Dogecoin (DOGE)</option>
+          <option value="ripple">XRP</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>CoinGecko API key (demo)</span>
+        <input id="apiKey" type="password" placeholder="Optional, improves rate limits" autocomplete="off" />
+      </label>
+    </section>
+
+    <section class="status">
+      <div id="priceNow" class="price">--</div>
+      <div id="stateBadge" class="badge badge--neutral">NEUTRAL</div>
+      <div id="changePct" class="change">0.00%</div>
+    </section>
+
+    <section class="chart-wrap">
+      <canvas id="chart"></canvas>
+      <div id="chartMessage" class="chart-message"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
